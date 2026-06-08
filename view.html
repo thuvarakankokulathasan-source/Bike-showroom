@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Bike Details</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+<div class="container">
+
+<a class="navbar-brand">🏍️ Bike Showroom</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link active" href="#">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="index.html#bikes">Bikes</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="index.html#contact">Contact</a>
+</li>
+
+</ul>
+</div>
+
+</div>
+</nav>
+
+<div class="container py-5">
+
+<div class="row">
+
+<div class="col-md-6">
+<img id="bikeImage" class="img-fluid rounded">
+</div>
+
+<div class="col-md-6">
+
+<h2 id="bikeName"></h2>
+<h4 id="bikePrice" class="text-danger"></h4>
+
+<ul class="list-group mb-3">
+<li class="list-group-item">Engine: <span id="engine"></span></li>
+<li class="list-group-item">Mileage: <span id="mileage"></span></li>
+<li class="list-group-item">Speed: <span id="speed"></span></li>
+<li class="list-group-item">Tank: <span id="tank"></span></li>
+</ul>
+
+<!-- FIXED BUTTON -->
+<a id="bookBtn" class="btn btn-success w-100">
+Book Test Ride
+</a>
+
+</div>
+</div>
+</div>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+const bike = params.get("bike");
+
+const data = {
+    sports: {
+        name: "Sports Bike",
+        image: "https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=1200",
+        price: "RS 1,500,000",
+        engine: "1000cc",
+        mileage: "35 km/l",
+        speed: "280 km/h",
+        tank: "17L"
+    },
+
+    cruiser: {
+        name: "Cruiser Bike",
+        image: "https://images.unsplash.com/photo-1558981359-219d6364c9c8?w=1200",
+        price: "RS 18,500,000",
+        engine: "650cc",
+        mileage: "40 km/l",
+        speed: "180 km/h",
+        tank: "20L"
+    },
+
+    adventure: {
+        name: "Adventure Bike",
+        image: "https://images.unsplash.com/photo-1449426468159-d96dbf08f19f?w=1200",
+        price: "RS 7,500,000",
+        engine: "1200cc",
+        mileage: "28 km/l",
+        speed: "220 km/h",
+        tank: "24L"
+    }
+};
+
+if (data[bike]) {
+
+    document.getElementById("bikeName").innerText = data[bike].name;
+    document.getElementById("bikeImage").src = data[bike].image;
+    document.getElementById("bikePrice").innerText = data[bike].price;
+    document.getElementById("engine").innerText = data[bike].engine;
+    document.getElementById("mileage").innerText = data[bike].mileage;
+    document.getElementById("speed").innerText = data[bike].speed;
+    document.getElementById("tank").innerText = data[bike].tank;
+
+    // PASS BIKE TO PREORDER PAGE
+    document.getElementById("bookBtn").href =
+        "preorderform.html?bike=" + bike;
+}
+</script>
+
+</body>
+</html>

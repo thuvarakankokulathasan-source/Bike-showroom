@@ -1,0 +1,128 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#f8f9fa;
+    font-family:Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar{
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.navbar-brand{
+    font-size:1.6rem;
+    font-weight:bold;
+}
+
+/* Carousel */
+.carousel-item img{
+    height:85vh;
+    object-fit:cover;
+}
+
+.carousel-caption{
+    bottom:25%;
+    background:rgba(0,0,0,0.55);
+    padding:25px;
+    border-radius:15px;
+}
+
+.carousel-caption h1{
+    font-size:3rem;
+    font-weight:700;
+}
+
+/* Section Title */
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.section-title h2{
+    font-weight:700;
+}
+
+/* Cards */
+.bike-card{
+    border:none;
+    border-radius:15px;
+    overflow:hidden;
+    transition:0.4s;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    height:100%;
+}
+
+.bike-card:hover{
+    transform:translateY(-10px);
+}
+
+/* Button */
+.btn-bike{
+    background:#dc3545;
+    color:#fff;
+    border:none;
+}
+
+.btn-bike:hover{
+    background:#bb2d3b;
+    color:#fff;
+}
+
+/* Contact box */
+.feature-box{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+/* Footer */
+footer{
+    background:#212529;
+    color:white;
+    padding:25px 0;
+    margin-top:70px;
+}
+
+/* Mobile */
+@media(max-width:768px){
+.carousel-item img{ height:60vh; }
+.carousel-caption{ bottom:15%; }
+.carousel-caption h1{ font-size:1.8rem; }
+}
+.bike-img{
+    width:100%;
+    border-radius:15px;
+}
+
+.spec-box{
+    background:#fff;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.price{
+    color:#dc3545;
+    font-size:32px;
+    font-weight:bold;
+}
+
+
+.card{
+    box-shadow:0 0 15px rgba(0,0,0,0.1);
+}
+.bike-card {
+    height: 100%;
+}
+
+.bike-img {
+    height: 250px;      /* same image height */
+    object-fit: cover;  /* crop image nicely */
+}
